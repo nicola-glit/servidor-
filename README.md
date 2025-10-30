@@ -1,6 +1,3 @@
-# Servidor 
+Creado Por Emanuel Moncada Neira 1115 
 
-Este proyecto fue creado por **Nicolas Cuevas 11-15**.
-
-## Descripción
-Servidor básico de ejemplo.
+Con la ayuda de el profesor Henry Ortegon
